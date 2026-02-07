@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.page {
+  display: none;
+  height: 100vh;
+  text-align: center;
+  padding-top: 80px;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #c2185b;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #880e4f;
+}
+
+.next-btn {
+  margin-top: 40px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 30px;
+  background: #c2185b;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.next-btn:hover {
+  background: #ad1457;
+}
+
+/* Falling roses & hearts */
+.animation-area span {
+  position: absolute;
+  top: -50px;
+  font-size: 24px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+/* Page 2 */
+.note {
+  background: rgba(255,255,255,0.85);
+  width: 80%;
+  margin: auto;
+  padding: 30px;
+  border-radius: 20px;
+  animation: pop 1s ease;
+}
+
+.note h2 {
+  color: #c2185b;
+}
+
+.note p {
+  margin: 20px 0;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.note h3 {
+  color: #880e4f;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Rose petals */
+.petal-area span {
+  position: absolute;
+  top: -40px;
+  font-size: 20px;
+  animation: petalFall linear infinite;
+}
+
+@keyframes petalFall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}

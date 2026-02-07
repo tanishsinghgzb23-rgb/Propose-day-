@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Propose Day Adu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+    <h1>💖 Happy Propose Day Adu 💖</h1>
+    <p class="subtitle">This rose is not just a flower, it’s my heart 🌹</p>
+
+    <div class="animation-area"></div>
+
+    <button class="next-btn" onclick="nextPage()">Next ➜</button>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <div class="petal-area"></div>
+
+    <div class="note">
+      <h2>🌹 For You, Adu 🌹</h2>
+      <p>
+        From the moment you came into my life,  
+        everything started blooming like roses 🌸  
+        Your smile makes my heart skip a beat 💓  
+        and today, with all my feelings,  
+        I just want to say…
+      </p>
+      <h3>Will you accept my rose and my heart? 💖</h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
